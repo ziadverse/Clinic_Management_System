@@ -1,0 +1,1 @@
+# medical_test_service.py — Marking a test pending/ready, calling medical_test_repository, and triggering the queue re-insertion when a test becomes ready (via queue_service)

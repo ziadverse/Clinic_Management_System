@@ -1,0 +1,1 @@
+# medical_test_dialog.py — Viewing/marking x-rays and other tests — talks to medical_test_service.

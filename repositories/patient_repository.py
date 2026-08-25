@@ -1,0 +1,2 @@
+# Functions that run SQL against the patients table: create_patient(), get_patient(id), get_all_patients(), update_patient()
+# patient_repository.py — SQL for patients: create_patient(), search_patients_by_name(), search_patients_by_phone(), get_patient(id), update_patient().

@@ -1,0 +1,1 @@
+#visits_view.py — Browse all visits/examinations/backups, filterable by day or patient — calls appointment_service.

@@ -1,0 +1,1 @@
+# prescription_service.py — Handles save/draft distinction (draft = stays in the app only, save = calls prescription_repository), and generating the printable version.

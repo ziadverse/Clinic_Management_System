@@ -1,0 +1,1 @@
+# medical_note_dialog.py — The note-writing screen — talks to medical_note_service for save/draft.

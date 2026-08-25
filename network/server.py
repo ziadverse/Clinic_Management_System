@@ -1,0 +1,2 @@
+# The socket server — accepts connections, identifies doctor vs secretary, routes JSON events between them, and (depending on what you decide) may call into services/ to update the database when an event happens
+# server.py — The socket server: accepts connections, identifies doctor vs. secretary, routes JSON events between them, possibly triggers service calls when certain events happen.

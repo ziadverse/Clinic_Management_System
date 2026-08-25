@@ -1,0 +1,2 @@
+# Shared connection logic used by both apps — connect to the server, send an event, run the background listener thread. Doctor and secretary apps both import this rather than duplicating socket code.
+# client.py — Shared connection logic used by both apps: connect to server, send an event, run the background listener thread.

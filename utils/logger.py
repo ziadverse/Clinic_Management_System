@@ -1,0 +1,3 @@
+# A simple logging setup so events/errors get written somewhere instead of just print()
+# Instead of scattering print() statements everywhere to debug things, a logger writes those same kinds of messages to a file, with a timestamp and severity level, so you have a permanent record of what happened — useful for a real app because print statements disappear once the terminal closes, but a log file persists. Example of what it'd let you write:
+# Writes events/errors to a log file with timestamps, instead of relying on print() statements that disappear when the terminal closes

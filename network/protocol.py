@@ -1,0 +1,2 @@
+# send_message() / recv_message() — the header-based send/receive functions your socket code already uses.
+# protocol.py — send_message() / recv_message() — the header-based send/receive functions, plus send_json()/recv_json() since your events now carry structured data.

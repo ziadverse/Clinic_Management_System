@@ -1,0 +1,2 @@
+# The queue rules that aren't just raw SQL — deciding who's next, handling the x-ray-ready re-insertion logic (patient goes right after whoever's currently with the doctor). Calls into visit_repository.py to actually persist changes.
+# queue_service.py — The queue rules: who's next, the x-ray-ready re-insertion (right after current patient), calling appointment_repository to actually update order/status.

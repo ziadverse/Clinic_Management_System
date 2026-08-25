@@ -1,0 +1,1 @@
+# medical_note_service.py — Same save/draft logic, but for notes — calls medical_note_repository only when actually saving.

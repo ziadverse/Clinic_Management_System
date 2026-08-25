@@ -1,0 +1,1 @@
+# auth_service.py — Checks login credentials against user_repository, hashes passwords, handles register logic.

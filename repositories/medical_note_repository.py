@@ -1,0 +1,1 @@
+# medical_note_repository.py — SQL for medical_notes: create_note(), get_notes_by_patient(), delete_note().

@@ -1,0 +1,2 @@
+# The doctor's main window UI: "I'm ready" button, current patient display, "needs x-ray" button, "visit complete" button, button to open history dialog.
+# dashboard_before.py — The "before patient enters" dashboard: status editor (Not Ready/Absent/Ready/Busy), view all visits/exams/backups by day or patient, view the virtual queue (read-only).

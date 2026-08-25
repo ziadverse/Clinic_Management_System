@@ -1,0 +1,1 @@
+# medical_test_repository.py — SQL for medical_tests: create_test(), update_test_status(), get_tests_by_patient(), delete_test().

@@ -1,0 +1,63 @@
+1) It is the secretary's responsibility to check whether the current visitor is a new patient
+or an existing one
+
+2) If the visitor is a new patient, the secretary should enter the visitor's name, date of 
+birth(the system will calculate the age automatically), phone number, gender and if there is
+a support or not and the visit type will be selected as a medical examination automatically.
+the secretary will be able to change it to avoid any problems. After pressing the confirm button
+the visit will be added to the virtual queue and will be added to the appointment table in
+database as waiting and the patient will be added to the patient table in database.
+
+3) If the visitor is an existing patient, the secretary should search for the patient by name
+or phone number and select the patient from the search results. The system will display the 
+patient's details and the last visit type.
+
+4) If the secretary found the patient he can modify any personal info and make a new visit.
+the details will be done automatically besides the visit type which will be the opposite of
+the last visit + the secretary can change any detail. After pressing the confirm button
+the visit will be added to the virtual queue and will be added to the appointment table in
+database as waiting.
+
+5) The Secretary will be able to view all visits, all examinations and all backups in general, 
+by day and by patient.
+
+6) The Secretary can modify any visit in the virtual queue without changing the virtual queue.
+
+7) The Secreraty can delete any visit from the virtual queue and the virtual queue will be 
+updated
+
+8) The Secretary & The doctor can view the virtual queue but only the secretary will be able to
+deal with it 
+
+9) The Secretary will only send the next patient when the doctor's status is ready
+
+10) The doctor will be able to edit his status (Not Ready/ Absent/ Ready/ Busy)
+
+11) When the doctor be ready the personal information of the next patient will be displayed
+
+12) The doctor will be able to view past visits and all its attachments
+
+13) The doctor will have 2 dashboards 1 before the patient enters (Editting Status/ View
+all visits, all examinations and all backups in general, by day and by patient/ View Virtual
+Queue) and 1 after the sending the patient that will begin with his personal information 
+( View Past Visits/ Write new Medical Note/ Write a prescription/ Pending x ray/ Pending
+ any other medical tests/ View Prescription/ View X ray/ View Medical Note/ Delete Medical 
+ Tests/ Delete Prescription/ Print X ray/ Print Prescription/ Save Medical Note/ Save 
+ Prescription/ Draft Medical Note/ Draft Prescription/ Finish Visit/ Draft Visit)
+
+ 14) When the doctor wants an xray he sends a message to the xray man to make the xray then the
+ visit will be drafted and the visit status will be waiting and the visit will be put in another
+ waiting list
+
+ 15) The Xray man will make the xray and put it in the system and the visit status will be 
+ ready
+
+ 16) The secretary will then send the patient in the waiting list to the doctor and the doctor
+ will be able to see the xray as it will be highlighted and will be able to print it too
+ and write the xray report
+
+ 17) The Doctor will be able to print the prescription too
+
+ 18) The Technician will be able to see the xray waiting list 
+
+ 18) Login, Register and Authentication are required

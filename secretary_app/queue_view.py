@@ -1,0 +1,1 @@
+# queue_view.py — Displays and manages the virtual queue: send next patient, modify a visit without reordering, delete a visit — calls queue_service.
